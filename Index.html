@@ -1,0 +1,461 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthBite Wellness | Small Changes. Better Health.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+:root{
+    --green:#5A8F29;
+    --orange:#F58220;
+    --dark:#222;
+    --light:#f7faf7;
+}
+
+body{
+    color:var(--dark);
+    background:#fff;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+}
+
+.logo-text{
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--green);
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(
+        rgba(90,143,41,.88),
+        rgba(90,143,41,.88)
+    ),
+    url('https://images.unsplash.com/photo-1490645935967-10de6ba17061');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero img{
+    width:220px;
+    margin-bottom:20px;
+    background:white;
+    border-radius:20px;
+    padding:10px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.hero h2{
+    color:#fff;
+    font-weight:400;
+    margin-top:10px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:40px;
+    margin:8px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:white;
+    color:var(--green);
+}
+
+.btn-secondary{
+    background:var(--orange);
+    color:white;
+}
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:var(--green);
+    font-size:2.2rem;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:var(--green);
+    margin-bottom:10px;
+}
+
+.about{
+    background:var(--light);
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.testimonial{
+    padding:25px;
+    background:#fafafa;
+    border-left:5px solid var(--orange);
+    border-radius:10px;
+}
+
+.form-section{
+    background:var(--light);
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button{
+    background:var(--green);
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+@media(max-width:768px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    .hero img{
+        width:170px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav-container">
+<div class="logo-text">HealthBite Wellness</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<section class="hero">
+
+<div>
+
+<img src="logo.png" alt="HealthBite Wellness">
+
+<h1>HealthBite Wellness</h1>
+
+<h2>Small Changes. Better Health.</h2>
+
+<p>
+Personalized nutrition guidance, evidence-based diet planning,
+and wellness coaching designed around your lifestyle and goals.
+</p>
+
+<a href="https://wa.me/91XXXXXXXXXX" class="btn btn-primary">
+Book Consultation
+</a>
+
+<a href="#contact" class="btn btn-secondary">
+Contact Us
+</a>
+
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<div class="container">
+
+<div class="section-title">
+<h2>About Us</h2>
+</div>
+
+<p style="text-align:center;max-width:800px;margin:auto;">
+At HealthBite Wellness, we believe that sustainable health starts
+with small daily choices. We provide personalized nutrition
+strategies that fit your lifestyle, helping you achieve long-term
+health and wellness goals.
+</p>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Our Services</h2>
+</div>
+
+<div class="services">
+
+<div class="card">
+<h3>Weight Loss Programs</h3>
+<p>Healthy and sustainable fat-loss nutrition plans.</p>
+</div>
+
+<div class="card">
+<h3>Weight Gain Programs</h3>
+<p>Customized nutrition strategies for healthy weight gain.</p>
+</div>
+
+<div class="card">
+<h3>PCOS Nutrition</h3>
+<p>Targeted nutrition support for hormone balance.</p>
+</div>
+
+<div class="card">
+<h3>Diabetes Nutrition</h3>
+<p>Evidence-based meal planning for blood sugar control.</p>
+</div>
+
+<div class="card">
+<h3>Heart Health</h3>
+<p>Nutrition plans supporting cardiovascular wellness.</p>
+</div>
+
+<div class="card">
+<h3>Lifestyle Coaching</h3>
+<p>Build healthy habits that last a lifetime.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Us?</h2>
+</div>
+
+<div class="features">
+
+<div class="feature">✔ Personalized Diet Plans</div>
+<div class="feature">✔ Science-Based Nutrition</div>
+<div class="feature">✔ Ongoing Support</div>
+<div class="feature">✔ Practical Meal Plans</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Success Stories</h2>
+</div>
+
+<div class="testimonials">
+
+<div class="testimonial">
+"Excellent guidance and practical meal plans."
+</div>
+
+<div class="testimonial">
+"I achieved my goals without following extreme diets."
+</div>
+
+<div class="testimonial">
+"Simple changes that made a huge difference."
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="form-section" id="contact">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Book a Consultation</h2>
+</div>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="number" placeholder="Age">
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="Health Goal">
+
+<textarea rows="5" placeholder="Tell us about your goals"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+<br>
+
+<p style="text-align:center;">
+📧 healthbiteswellness@gmail.com
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 HealthBite Wellness</p>
+<p>Small Changes. Better Health.</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/91XXXXXXXXXX">
+WhatsApp Us
+</a>
+
+</body>
+</html>
+```
